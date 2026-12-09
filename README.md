@@ -60,8 +60,7 @@ Upon attending this workshop, participants will be able to:
 + OpenShift Security (45 min)
 + Managing Application on top of OpenShift (Cloud Native, Pipelines) (60 min)
 
-LAB:  TBD
-
+LAB:  https://catalog.demo.redhat.com/workshop/p4xyak
 Password = OpenShift
 
 ### Day 3 (Optional) (240 min total)
